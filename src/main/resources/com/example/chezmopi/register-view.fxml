@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+
+<StackPane prefHeight="620.0" prefWidth="820.0"
+           style="-fx-background-color:#F5F0E8;"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1">
+
+    <HBox maxWidth="820" maxHeight="560"
+          style="-fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),40,0,0,0);">
+
+        <!-- Left banner -->
+        <VBox alignment="CENTER" spacing="14" prefWidth="280"
+              style="-fx-background-color:#2C3E50;
+                     -fx-background-radius:20 0 0 20;">
+            <padding><Insets top="50" right="30" bottom="50" left="30"/></padding>
+
+            <Label text="🍴" style="-fx-font-size:44;" />
+
+            <Label text="CHEZ MOPI"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:26; -fx-text-fill:#FFFFFF;" />
+
+            <Label text="Create your account&#10;to get started"
+                   textAlignment="CENTER" alignment="CENTER"
+                   style="-fx-font-family:Georgia; -fx-font-style:italic;
+                          -fx-font-size:14; -fx-text-fill:#C8D6E5;" />
+        </VBox>
+
+        <!-- Right form -->
+        <VBox alignment="CENTER_LEFT" spacing="12" prefWidth="540"
+              style="-fx-background-color:#FFFFFF;
+                     -fx-background-radius:0 20 20 0;">
+            <padding><Insets top="40" right="55" bottom="40" left="55"/></padding>
+
+            <Label text="Create Account"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:24; -fx-text-fill:#1A1A1A;" />
+
+            <TextField fx:id="fullNameField"
+                       promptText="Full Name"
+                       maxWidth="Infinity"
+                       style="-fx-background-color:#FFFFFF; -fx-border-color:#AAB7C4;
+                              -fx-border-radius:8; -fx-background-radius:8;
+                              -fx-text-fill:#1A1A1A; -fx-prompt-text-fill:#9AABB8;
+                              -fx-font-family:Georgia; -fx-font-size:15; -fx-padding:12 15;" />
+
+            <TextField fx:id="usernameField"
+                       promptText="Username (min. 3 characters)"
+                       maxWidth="Infinity"
+                       style="-fx-background-color:#FFFFFF; -fx-border-color:#AAB7C4;
+                              -fx-border-radius:8; -fx-background-radius:8;
+                              -fx-text-fill:#1A1A1A; -fx-prompt-text-fill:#9AABB8;
+                              -fx-font-family:Georgia; -fx-font-size:15; -fx-padding:12 15;" />
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Password (min. 6 characters)"
+                           maxWidth="Infinity"
+                           style="-fx-background-color:#FFFFFF; -fx-border-color:#AAB7C4;
+                                  -fx-border-radius:8; -fx-background-radius:8;
+                                  -fx-text-fill:#1A1A1A; -fx-prompt-text-fill:#9AABB8;
+                                  -fx-font-family:Georgia; -fx-font-size:15; -fx-padding:12 15;" />
+
+            <PasswordField fx:id="confirmField"
+                           promptText="Confirm Password"
+                           maxWidth="Infinity"
+                           style="-fx-background-color:#FFFFFF; -fx-border-color:#AAB7C4;
+                                  -fx-border-radius:8; -fx-background-radius:8;
+                                  -fx-text-fill:#1A1A1A; -fx-prompt-text-fill:#9AABB8;
+                                  -fx-font-family:Georgia; -fx-font-size:15; -fx-padding:12 15;" />
+
+            <Label text="Role"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:13; -fx-text-fill:#3D3D3D;" />
+
+            <ComboBox fx:id="roleBox"
+                      maxWidth="Infinity"
+                      style="-fx-background-color:#FFFFFF; -fx-border-color:#AAB7C4;
+                             -fx-border-radius:8; -fx-background-radius:8;
+                             -fx-font-family:Georgia; -fx-font-size:15;" />
+
+            <Label fx:id="statusLabel" text=""
+                   maxWidth="Infinity" wrapText="true"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold; -fx-font-size:13;" />
+
+            <Button text="Create Account"
+                    maxWidth="Infinity"
+                    onAction="#onRegisterClick"
+                    style="-fx-background-color:#2980B9; -fx-text-fill:#FFFFFF;
+                           -fx-font-family:Georgia; -fx-font-weight:bold;
+                           -fx-font-size:15; -fx-background-radius:8;
+                           -fx-padding:13 30; -fx-cursor:hand;" />
+
+            <Button text="← Back to Sign In"
+                    maxWidth="Infinity"
+                    onAction="#onBackClick"
+                    style="-fx-background-color:transparent; -fx-text-fill:#2980B9;
+                           -fx-font-family:Georgia; -fx-font-size:15;
+                           -fx-border-color:#2980B9; -fx-border-radius:8;
+                           -fx-background-radius:8; -fx-padding:11 30; -fx-cursor:hand;" />
+        </VBox>
+    </HBox>
+</StackPane>

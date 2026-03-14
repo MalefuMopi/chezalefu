@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane prefHeight="540.0" prefWidth="820.0"
+           style="-fx-background-color:#F5F0E8;"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1">
+
+    <HBox maxWidth="820" maxHeight="460"
+          style="-fx-effect:dropshadow(gaussian,rgba(0,0,0,0.18),40,0,0,0);">
+
+        <!-- Left branded banner -->
+        <VBox alignment="CENTER" spacing="14" prefWidth="340"
+              style="-fx-background-color:#2C3E50;
+                     -fx-background-radius:20 0 0 20;">
+            <padding><Insets top="50" right="40" bottom="50" left="40"/></padding>
+
+            <Label text="🍴" style="-fx-font-size:44;" />
+
+            <Label text="CHEZ MOPI"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:32; -fx-text-fill:#FFFFFF;" />
+
+            <Label text="The Art of Fine Dining"
+                   style="-fx-font-family:Georgia; -fx-font-style:italic;
+                          -fx-font-size:15; -fx-text-fill:#C8D6E5;" />
+
+            <Line startX="0" endX="200"
+                  style="-fx-stroke:rgba(255,255,255,0.3); -fx-stroke-width:1;" />
+
+            <Label text="Restaurant Management&#10;Point of Sale System"
+                   textAlignment="CENTER" alignment="CENTER"
+                   style="-fx-font-family:Georgia; -fx-font-size:14;
+                          -fx-text-fill:#C8D6E5;" />
+        </VBox>
+
+        <!-- Right login form -->
+        <VBox alignment="CENTER" spacing="16" prefWidth="480"
+              style="-fx-background-color:#FFFFFF;
+                     -fx-background-radius:0 20 20 0;">
+            <padding><Insets top="50" right="55" bottom="50" left="55"/></padding>
+
+            <Label text="Sign In"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:24; -fx-text-fill:#1A1A1A;" />
+
+            <Label text="Welcome back to Chez Mopi"
+                   style="-fx-font-family:Georgia; -fx-font-style:italic;
+                          -fx-font-size:13; -fx-text-fill:#5A5A5A;" />
+
+            <TextField fx:id="usernameField"
+                       promptText="Username"
+                       maxWidth="Infinity"
+                       style="-fx-background-color:#FFFFFF;
+                              -fx-border-color:#AAB7C4; -fx-border-radius:8;
+                              -fx-background-radius:8; -fx-text-fill:#1A1A1A;
+                              -fx-prompt-text-fill:#9AABB8;
+                              -fx-font-family:Georgia; -fx-font-size:15;
+                              -fx-padding:12 15;" />
+
+            <PasswordField fx:id="passwordField"
+                           promptText="Password"
+                           maxWidth="Infinity"
+                           style="-fx-background-color:#FFFFFF;
+                                  -fx-border-color:#AAB7C4; -fx-border-radius:8;
+                                  -fx-background-radius:8; -fx-text-fill:#1A1A1A;
+                                  -fx-prompt-text-fill:#9AABB8;
+                                  -fx-font-family:Georgia; -fx-font-size:15;
+                                  -fx-padding:12 15;" />
+
+            <Label fx:id="errorLabel" text=""
+                   maxWidth="Infinity" wrapText="true"
+                   style="-fx-font-family:Georgia; -fx-font-weight:bold;
+                          -fx-font-size:13; -fx-text-fill:#C0392B;" />
+
+            <Button text="Sign In"
+                    maxWidth="Infinity"
+                    onAction="#onLoginClick"
+                    style="-fx-background-color:#2980B9; -fx-text-fill:#FFFFFF;
+                           -fx-font-family:Georgia; -fx-font-weight:bold;
+                           -fx-font-size:15; -fx-background-radius:8;
+                           -fx-padding:13 30; -fx-cursor:hand;" />
+
+            <Button text="Create New Account"
+                    maxWidth="Infinity"
+                    onAction="#onRegisterClick"
+                    style="-fx-background-color:transparent; -fx-text-fill:#2980B9;
+                           -fx-font-family:Georgia; -fx-font-size:15;
+                           -fx-border-color:#2980B9; -fx-border-radius:8;
+                           -fx-background-radius:8; -fx-padding:11 30;
+                           -fx-cursor:hand;" />
+
+            <Label text="Default login:  admin  /  mopi2025"
+                   maxWidth="Infinity" alignment="CENTER"
+                   style="-fx-font-family:Georgia; -fx-font-style:italic;
+                          -fx-font-size:12; -fx-text-fill:#5A5A5A;" />
+        </VBox>
+    </HBox>
+</StackPane>

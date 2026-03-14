@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="560.0" prefWidth="800.0"
+           style="-fx-background-color:#F5F0E8;"
+           xmlns="http://javafx.com/javafx/21"
+           xmlns:fx="http://javafx.com/fxml/1">
+
+    <!-- Center content -->
+    <VBox alignment="CENTER" spacing="10.0">
+
+        <Label text="🍴" style="-fx-font-size:42;" />
+
+        <Label text="C H E Z"
+               style="-fx-font-family:Georgia; -fx-font-size:22; -fx-text-fill:#3D3D3D;" />
+
+        <Label text="MOPI"
+               style="-fx-font-family:Georgia; -fx-font-weight:bold; -fx-font-size:90;
+                      -fx-text-fill:#2C3E50;
+                      -fx-effect:dropshadow(gaussian,rgba(41,128,185,0.25),18,0.1,0,0);" />
+
+        <!-- Divider -->
+        <Line startX="0" endX="260"
+              style="-fx-stroke:#2980B9; -fx-stroke-width:2; -fx-opacity:0.5;" />
+
+        <Label text="The Art of Fine Dining"
+               style="-fx-font-family:Georgia; -fx-font-style:italic;
+                      -fx-font-size:20; -fx-text-fill:#3D3D3D;" />
+
+        <Label text="Restaurant Management System"
+               style="-fx-font-family:Georgia; -fx-font-size:13; -fx-text-fill:#5A5A5A;" />
+
+        <!-- Spacer -->
+        <Label text="" prefHeight="20" />
+
+        <!-- Progress bar container -->
+        <StackPane maxWidth="280" alignment="CENTER_LEFT">
+            <!-- Background track -->
+            <Rectangle width="280" height="6" arcWidth="6" arcHeight="6"
+                       fill="#D0D7E0" />
+            <!-- Animated fill bar -->
+            <Rectangle fx:id="progressBar" width="0" height="6"
+                       arcWidth="6" arcHeight="6"
+                       fill="#2980B9" />
+        </StackPane>
+
+        <Label fx:id="loadingLabel"
+               text="Connecting to database..."
+               style="-fx-font-family:Georgia; -fx-font-style:italic;
+                      -fx-font-size:13; -fx-text-fill:#5A5A5A;" />
+    </VBox>
+</StackPane>
